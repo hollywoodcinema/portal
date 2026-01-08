@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hollywood Cinema | Employee Apps</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login" id="login">
+  <div class="login-box">
+    <img src="images/logo.png" alt="Logo">
+    <h2>Employee Login</h2>
+    <input id="empId" placeholder="User">
+    <input id="empPw" type="password" placeholder="Password">
+    <button id="loginBtn">Sign In</button>
+    <p id="error" style="color:red;font-size:13px;"></p>
+  </div>
+</div>
+
+<!-- PORTAL -->
+<div id="portal" class="hidden">
+<header>
+  <div class="brand">
+    <img src="images/logo.png" alt="Logo">
+    <strong>Hollywood Cinema Employee Apps</strong>
+  </div>
+  <a href="#" id="logoutBtn" style="color:#d1d5db;text-decoration:none;">Log Out</a>
+</header>
+
+<div class="container">
+  <h2>Apps</h2>
+  <p>Approved tools and websites.</p>
+
+  <div class="apps" id="apps"></div>
+
+  <div class="admin-panel hidden" id="adminPanel">
+    <h3>Admin Controls</h3>
+    <button class="small" id="addAppBtn">Add App</button>
+  </div>
+</div>
+</div>
+
+<input type="file" id="fileInput" accept="image/*" class="hidden">
+
+<script src="script.js"></script>
+</body>
+</html>

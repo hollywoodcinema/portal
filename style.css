@@ -1,0 +1,21 @@
+body { margin:0; font-family:Segoe UI, Tahoma, sans-serif; background:#f9fafb; color:#374151; }
+.hidden { display:none; }
+.login { display:flex; justify-content:center; align-items:center; height:100vh; }
+.login-box { background:white; padding:30px; border-radius:12px; box-shadow:0 20px 40px rgba(0,0,0,.1); text-align:center; width:320px; }
+.login-box img { width:70px; margin-bottom:15px; }
+.login-box input, .login-box button { width:100%; padding:10px; margin-top:10px; border-radius:8px; }
+.login-box input { border:1px solid #e5e7eb; }
+.login-box button { border:none; background:#b91c1c; color:white; cursor:pointer; }
+
+header { background:#111827; color:white; padding:16px 28px; display:flex; justify-content:space-between; align-items:center; }
+.brand { display:flex; align-items:center; gap:12px; }
+.brand img { width:40px; }
+.container { max-width:1200px; margin:auto; padding:30px; }
+
+.apps { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; }
+.app { background:white; border:1px solid #e5e7eb; border-radius:12px; padding:20px; text-align:center; }
+.app img { width:64px; height:64px; object-fit:contain; margin-bottom:10px; }
+.app a { display:block; color:#b91c1c; text-decoration:none; font-weight:600; margin-top:8px; }
+
+.admin-panel { margin-top:30px; border:2px dashed #b91c1c; padding:20px; border-radius:12px; }
+button.small { margin-top:6px; padding:6px 10px; font-size:12px; border:none; border-radius:6px; background:#b91c1c; color:white; cursor:pointer; }
